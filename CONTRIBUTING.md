@@ -4,6 +4,8 @@ If you would like to contribute code you can do so through GitHub by forking the
 
 When submitting code, please make every effort to follow existing conventions and style in order to keep the code as readable as possible.
 
+Fork-local smoke validation note: this repository copy may contain temporary pull requests used to validate automated SDLC review tooling before any upstream contribution is prepared.
+
 ## License
 
 By contributing your code, you agree to license your contribution under the terms of the APLv2: https://github.com/Netflix/Hystrix/blob/master/LICENSE-2.0.txt
